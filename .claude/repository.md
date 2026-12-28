@@ -1,6 +1,6 @@
 # java-service-archetype
 
-The facts that the skills of the [dbUnit Claude plugin](https://github.com/dbunit/dbunit-claude-plugin) need. The settings for their scripts are in `repository.json`.
+The facts that the skills of the [dbUnit Claude plugin](https://github.com/dbunit/dbunit-claude-plugin) need, besides those of the `CLAUDE.md`. The settings for their scripts are in `repository.json`.
 
 * **Release tags.** `v<x.y.z>`, which `maven-release-plugin` creates.
 * **Layout.** One Maven module with the packaging `maven-archetype`. There is no Java code: the script `src/main/resources/META-INF/archetype-post-generate.groovy` generates every module of a project. Each folder of `src/test/resources/projects` is one test, and the site pages are in `src/site/asciidoc`.
