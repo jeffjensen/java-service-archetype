@@ -1,0 +1,4 @@
+{
+  "commitCheck": "./mvnw -o -q -Darchetype.test.skip=true package",
+  "tipChecks": { "verify": "./mvnw -B clean verify" }
+}
